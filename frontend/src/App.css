@@ -1,0 +1,41 @@
+.app {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.langs {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin: 20px auto;
+  align-items: center;
+}
+
+.langs select {
+  padding: 10px;
+}
+
+button {
+  padding : 15px 30px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 10px;
+  background: rgb(98, 50, 228);
+  color: white;
+  cursor: pointer;
+}
+
+.translations {
+  margin-top: 30px;
+  text-align: left;
+}
+
+.translations > div {
+  padding: 10;
+  margin: 10px 0;
+  background: rgb(227, 213, 213);
+  border-radius: 5px;
+
+}
